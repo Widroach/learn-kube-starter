@@ -21,5 +21,7 @@ spec:
             - configMapRef:
                 name: testram-configmap
           resources:
+            requests:
+              memory: 40000Mi
             limits:
-              memory: 256Mi
+              memory: 40000Mi
